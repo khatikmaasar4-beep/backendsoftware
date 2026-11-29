@@ -6,7 +6,7 @@ const path = require('path');
 
 // Resolve to the backend/data directory (relative to project root)
 // Resolve data directory; allow override with DATA_DIR (Render persistence)
-const dataDir = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.resolve('backend', 'data');
+const dataDir = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.resolve(__dirname, '../data');
 
 // Ensure the data directory exists – create it lazily if missing
 if (!fs.existsSync(dataDir)) {

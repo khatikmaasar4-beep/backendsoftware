@@ -4,17 +4,28 @@ const fs = require('fs');
 const path = require('path');
 const bcrypt = require('bcryptjs');
 
-const dataDir = path.resolve('backend', 'data');
+const dataDir = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.resolve(__dirname, '../data');
 if (!fs.existsSync(dataDir)) {
   fs.mkdirSync(dataDir, { recursive: true });
 }
 
 const writeIfMissing = (filename, generator) => {
   const filePath = path.join(dataDir, filename);
-  if (!fs.existsSync(filePath)) {
+  let shouldWrite = !fs.existsSync(filePath);
+  if (!shouldWrite) {
+    try {
+      const content = fs.readFileSync(filePath, 'utf-8').trim();
+      if (!content || content === '[]') {
+        shouldWrite = true;
+      }
+    } catch {
+      shouldWrite = true;
+    }
+  }
+  if (shouldWrite) {
     const data = generator();
     fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf-8');
-    console.log(`Created ${filename}`);
+    console.log(`Initialized ${filename}`);
   }
 };
 
@@ -78,7 +89,7 @@ writeIfMissing('attendance.json', () => {
 });
 
 // Correction Requests – 5 demo pending requests
-writeIfMissing('correctionRequests.json', () => {
+writeIfMissing('corrections.json', () => {
   const arr = [];
   for (let i = 1; i <= 5; i++) {
     arr.push({

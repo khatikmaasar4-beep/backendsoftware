@@ -1,25 +1,23 @@
-{
-  "users": [
-    {
-      "id": "1",
-      "name": "Admin User",
-      "email": "admin@example.com",
-      "password": "$2a$10$CwTycUXWue0Thq9St6bB9eZ/5shhV6hD8Vx9eEx7GkLRvO6G4XZQ.",
-      "role": "admin"
-    },
-    {
-      "id": "2",
-      "name": "Teacher One",
-      "email": "teacher1@example.com",
-      "password": "$2a$10$CwTycUXWue0Thq9St6bB9eZ/5shhV6hD8Vx9eEx7GkLRvO6G4XZQ.",
-      "role": "teacher"
-    },
-    {
-      "id": "3",
-      "name": "Student One",
-      "email": "student1@example.com",
-      "password": "$2a$10$CwTycUXWue0Thq9St6bB9eZ/5shhV6hD8Vx9eEx7GkLRvO6G4XZQ.",
-      "role": "student"
-    }
-  ]
-}
+[
+  {
+    "id": "user-1",
+    "name": "Admin User",
+    "email": "admin@test.com",
+    "password": "$2b$10$fP4OBD5G2Vk16z3alhL0auhN1vbyOZj.C2KBrtXAjb5tEq28uL/Zq",
+    "role": "admin"
+  },
+  {
+    "id": "user-2",
+    "name": "Teacher User",
+    "email": "teacher@test.com",
+    "password": "$2b$10$fP4OBD5G2Vk16z3alhL0auhN1vbyOZj.C2KBrtXAjb5tEq28uL/Zq",
+    "role": "teacher"
+  },
+  {
+    "id": "user-3",
+    "name": "Student User",
+    "email": "student@test.com",
+    "password": "$2b$10$fP4OBD5G2Vk16z3alhL0auhN1vbyOZj.C2KBrtXAjb5tEq28uL/Zq",
+    "role": "student"
+  }
+]

@@ -6,7 +6,10 @@ const bcrypt = require('bcryptjs');
 
 // Generate JWT token
 function generateToken(id, role) {
-  return jwt.sign({ id, role }, process.env.JWT_SECRET, { expiresIn: '7d' });
+  if (!process.env.JWT_SECRET) {
+  throw new Error('JWT_SECRET is not configured');
+}
+return jwt.sign({ id, role }, process.env.JWT_SECRET, { expiresIn: '7d' });
 }
 
 // Find user by email (case‑insensitive)

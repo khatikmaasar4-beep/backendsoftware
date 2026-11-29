@@ -1,0 +1,44 @@
+[
+  {
+    "id": "class-1",
+    "name": "B.Tech CSE Year 1",
+    "teacher": "teach-1",
+    "description": "B.Tech CSE class"
+  },
+  {
+    "id": "class-2",
+    "name": "B.Tech ECE Year 2",
+    "teacher": "teach-2",
+    "description": "B.Tech ECE class"
+  },
+  {
+    "id": "class-3",
+    "name": "B.Tech ME Year 3",
+    "teacher": "teach-3",
+    "description": "B.Tech ME class"
+  },
+  {
+    "id": "class-4",
+    "name": "B.Tech CE Year 4",
+    "teacher": "teach-4",
+    "description": "B.Tech CE class"
+  },
+  {
+    "id": "class-5",
+    "name": "B.Tech EE Year 5",
+    "teacher": "teach-5",
+    "description": "B.Tech EE class"
+  },
+  {
+    "id": "class-6",
+    "name": "B.Tech IT Year 6",
+    "teacher": "teach-6",
+    "description": "B.Tech IT class"
+  },
+  {
+    "id": "class-1795930062644",
+    "name": "Audit Class 101",
+    "teacher": "teach-1",
+    "description": "For audit"
+  }
+]

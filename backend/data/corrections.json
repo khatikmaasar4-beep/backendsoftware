@@ -1,0 +1,57 @@
+[
+  {
+    "id": "corr-1",
+    "attendanceId": "att-1",
+    "studentId": "stu-1",
+    "reason": "Reason 1",
+    "status": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  {
+    "id": "corr-2",
+    "attendanceId": "att-2",
+    "studentId": "stu-2",
+    "reason": "Reason 2",
+    "status": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  {
+    "id": "corr-3",
+    "attendanceId": "att-3",
+    "studentId": "stu-3",
+    "reason": "Reason 3",
+    "status": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  {
+    "id": "corr-4",
+    "attendanceId": "att-4",
+    "studentId": "stu-4",
+    "reason": "Reason 4",
+    "status": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  {
+    "id": "corr-5",
+    "attendanceId": "att-5",
+    "studentId": "stu-5",
+    "reason": "Reason 5",
+    "status": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  {
+    "id": "corr-1795930114208",
+    "attendanceId": "att-1795930097296",
+    "studentId": "user-3",
+    "reason": "I was present, please correct",
+    "status": "approved",
+    "reviewedBy": "user-1",
+    "reviewedAt": "2026-11-29T05:28:49.374Z",
+    "createdAt": "2026-11-29T05:28:34.208Z"
+  }
+]
